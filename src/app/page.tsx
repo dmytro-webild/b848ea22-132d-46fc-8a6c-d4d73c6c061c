@@ -75,7 +75,7 @@ export default function LandingPage() {
           href: "#",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/still-life-sustainability-concept-arrangement_23-2148996994.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/still-life-sustainability-concept-arrangement_23-2148996994.jpg?_wi=1"
       imageAlt="Luxury AI-selected linen shirt"
       showDimOverlay={true}
     />
@@ -128,7 +128,7 @@ export default function LandingPage() {
               value: "Minimal Luxe",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-sustainability-concept-arrangement_23-2148996994.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-sustainability-concept-arrangement_23-2148996994.jpg?_wi=2",
           imageAlt: "ai fashion app upload interface",
         },
         {
@@ -145,7 +145,7 @@ export default function LandingPage() {
               imageAlt: "AI Recommended Linen Pants",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/line-green-thread-reels_23-2148212662.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/line-green-thread-reels_23-2148212662.jpg?_wi=1",
           imageAlt: "ai fashion app upload interface",
         },
       ]}
@@ -175,7 +175,7 @@ export default function LandingPage() {
           title: "Tailoring Precision",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/line-green-thread-reels_23-2148212662.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/line-green-thread-reels_23-2148212662.jpg?_wi=2"
       imageAlt="Cinematic close-up of luxury linen fabric"
       mediaAnimation="slide-up"
     />
